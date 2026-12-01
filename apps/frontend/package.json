@@ -31,7 +31,7 @@
     "axios": "^1.20.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "hono": "^4.6.0",
+    "hono": "^4.13.16",
     "pinia": "^2",
     "reka-ui": "^2.10.5",
     "tailwind-merge": "^3.7.0",
@@ -54,7 +54,7 @@
     "storybook": "^10.6.2",
     "tailwindcss": "^4.3.3",
     "typescript": "^5.7.0",
-    "vite": "^6.0.0",
+    "vite": "^6.4.5",
     "vitest": "^4.1.11",
     "vue-tsc": "^2.2.0",
     "wrangler": "^4.135.0"
