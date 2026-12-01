@@ -49,7 +49,7 @@
     "@vue/test-utils": "^2.4.0",
     "@vue/typescript-plugin": "^3.3.11",
     "backend": "workspace:*",
-    "happy-dom": "^16.0.0",
+    "happy-dom": "^21.0.4",
     "orval": "^8.37.0",
     "storybook": "^10.6.2",
     "tailwindcss": "^4.3.3",
