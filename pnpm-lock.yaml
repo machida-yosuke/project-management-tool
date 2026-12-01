@@ -43,7 +43,7 @@ importers:
         version: 0.8.8(hono@4.13.16)
       '@hono/zod-validator':
         specifier: ^0.9.1
-        version: 0.9.1(hono@4.13.16)(zod@4.6.5)
+        version: 0.9.1(hono@4.13.16)(zod@4.6.7)
       '@pm-tool/shared':
         specifier: workspace:*
         version: link:../../packages/shared
@@ -54,8 +54,8 @@ importers:
         specifier: ^4.13.16
         version: 4.13.16
       zod:
-        specifier: ^4.6.5
-        version: 4.6.5
+        specifier: ^4.6.6
+        version: 4.6.7
     devDependencies:
       '@cloudflare/vitest-plugin':
         specifier: ^1.1.13
@@ -173,7 +173,7 @@ importers:
         version: 16.8.1
       orval:
         specifier: ^8.37.0
-        version: 8.37.0(@pinia/colada@1.4.6(pinia@2.3.1(typescript@5.9.3)(vue@3.5.43(typescript@5.9.3)))(vue@3.5.43(typescript@5.9.3)))(prettier@3.9.8)(typescript@5.9.3)(zod@4.6.5)
+        version: 8.37.0(@pinia/colada@1.4.6(pinia@2.3.1(typescript@5.9.3)(vue@3.5.43(typescript@5.9.3)))(vue@3.5.43(typescript@5.9.3)))(prettier@3.9.8)(typescript@5.9.3)(zod@4.6.7)
       storybook:
         specifier: ^10.6.2
         version: 10.6.2(@types/react@19.3.0)(prettier@3.9.8)(react@19.3.0)
@@ -2759,6 +2759,9 @@ packages:
   csstype@3.2.3:
     resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
 
+  csstype@3.2.4:
+    resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
+
   de-indent@1.0.2:
     resolution: {integrity: sha512-e/1zu3xH5MQryN2zdVaF0OrdNLUbvWxzMbi+iNA6Bky7l1RoP8a2fIbRocyHclXt/arDrrR6lL3TqFD9pMQTsg==}
 
@@ -4318,8 +4321,8 @@ packages:
   zod@4.4.3:
     resolution: {integrity: sha512-ytENFjIJFl2UwYglde2jchW2Hwm4GJFLDiSXWdTrJQBIN9Fcyp7n4DhxJEiWNAJMV1/BqWfW/kkg71UDcHJyTQ==}
 
-  zod@4.6.5:
-    resolution: {integrity: sha512-v5l/aFXZQeai4awLbOpSoHecE9UiMrnfx75tEXLjNonXVARxQ5mOeipTjROUchszUNCqnE+hqAMujRsRHsut2Q==}
+  zod@4.6.7:
+    resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
 snapshots:
 
@@ -4883,10 +4886,10 @@ snapshots:
     dependencies:
       hono: 4.13.16
 
-  '@hono/zod-validator@0.9.1(hono@4.13.16)(zod@4.6.5)':
+  '@hono/zod-validator@0.9.1(hono@4.13.16)(zod@4.6.7)':
     dependencies:
       hono: 4.13.16
-      zod: 4.6.5
+      zod: 4.6.7
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -5108,21 +5111,21 @@ snapshots:
     transitivePeerDependencies:
       - '@faker-js/faker'
 
-  '@orval/hono@8.37.0(typescript@5.9.3)(zod@4.6.5)':
+  '@orval/hono@8.37.0(typescript@5.9.3)(zod@4.6.7)':
     dependencies:
       '@orval/core': 8.37.0
-      '@orval/zod': 8.37.0(zod@4.6.5)
+      '@orval/zod': 8.37.0(zod@4.6.7)
     optionalDependencies:
       typescript: 5.9.3
     transitivePeerDependencies:
       - '@faker-js/faker'
       - zod
 
-  '@orval/mcp@8.37.0(zod@4.6.5)':
+  '@orval/mcp@8.37.0(zod@4.6.7)':
     dependencies:
       '@orval/core': 8.37.0
       '@orval/fetch': 8.37.0
-      '@orval/zod': 8.37.0(zod@4.6.5)
+      '@orval/zod': 8.37.0(zod@4.6.7)
     transitivePeerDependencies:
       - '@faker-js/faker'
       - zod
@@ -5163,13 +5166,13 @@ snapshots:
     transitivePeerDependencies:
       - '@faker-js/faker'
 
-  '@orval/zod@8.37.0(zod@4.6.5)':
+  '@orval/zod@8.37.0(zod@4.6.7)':
     dependencies:
       '@orval/core': 8.37.0
       jsesc: 3.1.0
       remeda: 2.50.0
     optionalDependencies:
-      zod: 4.6.5
+      zod: 4.6.7
     transitivePeerDependencies:
       - '@faker-js/faker'
 
@@ -5456,7 +5459,7 @@ snapshots:
       '@scalar/helpers': 0.15.0
       nanoid: 5.1.16
       type-fest: 5.10.0
-      zod: 4.6.5
+      zod: 4.6.7
 
   '@sec-ant/readable-stream@0.4.1': {}
 
@@ -5848,7 +5851,7 @@ snapshots:
 
   '@types/react@19.3.0':
     dependencies:
-      csstype: 3.2.3
+      csstype: 3.2.4
 
   '@types/web-bluetooth@0.0.21': {}
 
@@ -6373,6 +6376,8 @@ snapshots:
   cssesc@3.0.0: {}
 
   csstype@3.2.3: {}
+
+  csstype@3.2.4: {}
 
   de-indent@1.0.2: {}
 
@@ -7162,7 +7167,7 @@ snapshots:
 
   orderedmap@2.1.1: {}
 
-  orval@8.37.0(@pinia/colada@1.4.6(pinia@2.3.1(typescript@5.9.3)(vue@3.5.43(typescript@5.9.3)))(vue@3.5.43(typescript@5.9.3)))(prettier@3.9.8)(typescript@5.9.3)(zod@4.6.5):
+  orval@8.37.0(@pinia/colada@1.4.6(pinia@2.3.1(typescript@5.9.3)(vue@3.5.43(typescript@5.9.3)))(vue@3.5.43(typescript@5.9.3)))(prettier@3.9.8)(typescript@5.9.3)(zod@4.6.7):
     dependencies:
       '@commander-js/extra-typings': 15.0.0(commander@15.0.0)
       '@orval/angular': 8.37.0
@@ -7170,14 +7175,14 @@ snapshots:
       '@orval/core': 8.37.0
       '@orval/effect': 8.37.0
       '@orval/fetch': 8.37.0
-      '@orval/hono': 8.37.0(typescript@5.9.3)(zod@4.6.5)
-      '@orval/mcp': 8.37.0(zod@4.6.5)
+      '@orval/hono': 8.37.0(typescript@5.9.3)(zod@4.6.7)
+      '@orval/mcp': 8.37.0(zod@4.6.7)
       '@orval/mock': 8.37.0
       '@orval/pinia-colada': 8.37.0(@pinia/colada@1.4.6(pinia@2.3.1(typescript@5.9.3)(vue@3.5.43(typescript@5.9.3)))(vue@3.5.43(typescript@5.9.3)))
       '@orval/query': 8.37.0
       '@orval/solid-start': 8.37.0
       '@orval/swr': 8.37.0
-      '@orval/zod': 8.37.0(zod@4.6.5)
+      '@orval/zod': 8.37.0(zod@4.6.7)
       '@scalar/json-magic': 0.13.5
       '@scalar/openapi-parser': 0.29.7
       '@scalar/openapi-types': 0.9.6
@@ -7993,4 +7998,4 @@ snapshots:
 
   zod@4.4.3: {}
 
-  zod@4.6.5: {}
+  zod@4.6.7: {}
